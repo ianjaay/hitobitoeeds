@@ -60,8 +60,8 @@ module Hitobito
     # config.i18n.load_path += Dir[Rails.root.join('my', 'locales', '*.{rb,yml}').to_s]
     # Define which locales from the rails-i18n gem should be loaded
     config.i18n.available_locales = [:de, :fr, :it, :en] # en required for faker (seeds)
-    config.i18n.default_locale = :de
-    config.i18n.locale = :de # required to always have default_locale used if nothing else is set.
+    config.i18n.default_locale = :fr
+    config.i18n.locale = :fr # required to always have default_locale used if nothing else is set.
     # All languages should fall back on each other to avoid empty attributes
     # if an entry is created in a different language.
     # This is read by globalize as well
