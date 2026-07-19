@@ -35,7 +35,7 @@ module Dropdown
       merge_group_item unless group.archived?
       move_group_item unless group.archived?
       archive_group_item if group.archivable?
-      delete_group_item if !group.protected? && template.can?(:destroy, group)
+      delete_group_item if !group.root? && template.can?(:destroy, group)
     end
 
     # Dropdown items
@@ -58,13 +58,13 @@ module Dropdown
 
     def archive_group_item
       add_item(translate(:archive), template.archive_group_path(group),
-        data: {confirm: template.ti(:confirm_archive), method: :post})
+        data: {turbo_confirm: template.ti(:confirm_archive), turbo_method: :post})
     end
 
     def delete_group_item
       add_divider unless group.archived?
       add_item(translate(:delete), template.group_path(group),
-        data: {confirm: template.ti(:confirm_delete), method: :delete})
+        data: {turbo_confirm: template.ti(:confirm_delete), turbo_method: :delete})
     end
   end
 end

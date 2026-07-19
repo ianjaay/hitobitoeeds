@@ -212,9 +212,9 @@ fr:
     move: "Déplacer"
     merge: "Fusionner"
     archive: "Archiver"
-    delete: Löschen
-    edit_service_token: API-Keys
-    edit_calendar_feeds: Kalender-Feeds
+    delete: "Supprimer"
+    edit_service_token: "Clés API"
+    edit_calendar_feeds: "Flux de calendriers"
 
   dropdown/people_email_export:
     button: "Exporter les adresses e-mail"

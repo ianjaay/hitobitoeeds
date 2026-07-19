@@ -9,6 +9,24 @@ GIT
       graphiti (~> 1.3)
       transproc
 
+PATH
+  remote: ../hitobito_eeds
+  specs:
+    hitobito_eeds (0.1.0)
+      hitobito_pbs
+
+PATH
+  remote: ../hitobito_pbs
+  specs:
+    hitobito_pbs (2.9.0)
+      hitobito_youth
+
+PATH
+  remote: ../hitobito_youth
+  specs:
+    hitobito_youth (2.9.3)
+      social_security_number (~> 0.1.12)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -733,6 +751,7 @@ GEM
     simplecov_json_formatter (0.1.4)
     simpleidn (0.2.3)
     slop (3.6.0)
+    social_security_number (0.1.12)
     sorted_set (1.0.3)
       rbtree
       set (~> 1.0)
@@ -887,6 +906,9 @@ DEPENDENCIES
   haml
   headless
   hirb
+  hitobito_eeds!
+  hitobito_pbs!
+  hitobito_youth!
   http_accept_language
   icalendar
   image_processing
